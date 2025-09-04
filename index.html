@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Renz Clothing - Home</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="assets/logo.png" alt="Renz Clothing Logo">
+      <h1>Renz Clothing</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="kategori-baju.html">Baju</a>
+          <ul class="submenu">
+            <li><a href="kategori-baju.html#kaos">Kaos</a></li>
+            <li><a href="kategori-baju.html#kemeja">Kemeja</a></li>
+          </ul>
+        </li>
+        <li><a href="kategori-celana.html">Celana</a>
+          <ul class="submenu">
+            <li><a href="kategori-celana.html#jeans">Jeans</a></li>
+            <li><a href="kategori-celana.html#panjang">Panjang</a></li>
+          </ul>
+        </li>
+        <li><a href="kategori-sepatu.html">Sepatu</a>
+          <ul class="submenu">
+            <li><a href="kategori-sepatu.html#sneakers">Sneakers</a></li>
+            <li><a href="kategori-sepatu.html#formal">Formal</a></li>
+          </ul>
+        </li>
+        <li><a href="keranjang.html">Keranjang</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="banner">
+      <h2>Promo Spesial Hari Ini!</h2>
+      <p>Dapatkan diskon hingga 50% untuk produk pilihan.</p>
+    </section>
+    <section class="produk-unggulan">
+      <h2>Produk Populer</h2>
+      <div class="grid-produk">
+        <div class="produk">
+          <img src="assets/kaos1.jpg" alt="Dreambirds Artwear">
+          <h3>Dreambirds Artwear</h3>
+          <p>Rp. 150.000</p>
+          <button onclick="tambahKeranjang('Dreambirds Artwear', 150000)">Beli</button>
+        </div>
+        <div class="produk">
+          <img src="assets/sepatu1.jpg" alt="Air Jordan">
+          <h3>Air Jordan</h3>
+          <p>Rp. 5.000.000</p>
+          <button onclick="tambahKeranjang('Air Jordan', 5000000)">Beli</button>
+        </div>
+        <div class="produk">
+          <img src="assets/celana1.jpg" alt="Levi's Jeans">
+          <h3>Levi's Jeans</h3>
+          <p>Rp. 500.000</p>
+          <button onclick="tambahKeranjang('Levi\'s Jeans', 500000)">Beli</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 Renz Clothing. All rights reserved.</p>
+  </footer>
+</body>
+</html>
